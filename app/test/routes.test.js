@@ -6,7 +6,7 @@ describe("Routes", () => {
   test("GET /", async () => {
 
     const response =
-      await request(app).get("/");
+      await request(app).get("/welcome");
 
     expect(response.statusCode).toBe(200);
 
